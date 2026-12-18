@@ -2,6 +2,55 @@
   {
     "title": "Statistiques",
     "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Publications",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Page suivante",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications?page=1",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Page courante 1",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications?page=0",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Outils statistiques",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/outils-statistiques",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Dernière page 127",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications?page=126",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Bloc-notes Éco",
+    "institution": "Banque de France",
+    "date": "2026-12-18",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/bloc-note-eco",
+    "description": "Publication Banque de France du 2026-12-18"
+  },
+  {
+    "title": "Statistiques",
+    "institution": "Banque de France",
     "date": "2026-12-17",
     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/statistiques",
     "description": "Publication Banque de France du 2026-12-17"
@@ -40,6 +89,13 @@
     "date": "2026-12-17",
     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications?page=125",
     "description": "Publication Banque de France du 2026-12-17"
+  },
+  {
+    "title": "Date de mise en ligne",
+    "institution": "Assemblée nationale",
+    "date": "2026-12-17",
+    "url": "https://www2.assemblee-nationale.fr/documents/liste?limit=150&amp;type=rapports-information&amp;legis=17&amp;type_tri=DATE_MISE_LIGNE",
+    "description": "Rapport d'information publié le 2026-12-17"
   },
   {
     "title": "Bloc-notes Éco",
